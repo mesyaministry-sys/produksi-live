@@ -74,6 +74,7 @@ DAFTAR_FILE = {
     "September 2026": "14xOr69c9alvR7jr7luMiR-Yjzns8FbABejiuJVTrvDc",
     "Oktober 2026": "1_bStvEEbkEGjY0keM-vnfB5fAqLyGJHa-_eqJExCZyI",
     "November 2026": "1y8Q74uYmgrVuGnlp8_S47oN_GR-OqI1pEvbqPNMKAxk",
+    "Desember 2026": "1jWXS409oAC7PTUUSyijNVeAl4fSx2XHTvQDcFeRIoBM",
 }
 
 # ==========================================
